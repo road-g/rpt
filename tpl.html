@@ -10,10 +10,18 @@
 .hd .nm{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
 .hd .mu{color:var(--mu);font-size:14px;margin-top:4px}
 .hl{font-size:21px;font-weight:700;line-height:1.45;margin:0 0 16px}
-.kvs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.kvs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
 .kv{background:var(--acl);border-radius:6px;padding:8px 14px}.kv span{display:block;font-size:12px;color:var(--mu)}.kv b{font-size:18px;color:var(--ac)}
-ul{padding-left:20px;margin:0 0 18px}li{margin-bottom:8px}
-.rk{font-size:14px;color:var(--mu);border-top:1px solid var(--ln);padding-top:12px;margin-bottom:22px}
+.sec{margin:0 0 22px;padding-top:16px;border-top:1px solid var(--ln)}
+.sec h2{font-size:17px;font-weight:800;margin:0 0 10px;line-height:1.4;letter-spacing:-.01em}
+.sec h2 i{font-style:normal;display:inline-block;min-width:20px;color:var(--ac);font-size:14px;vertical-align:2px}
+.fs{list-style:none;padding:0;margin:0}
+.fs li{position:relative;padding-left:14px;margin-bottom:7px;font-size:16px;line-height:1.55}
+.fs li:before{content:"";position:absolute;left:2px;top:.65em;width:5px;height:5px;border-radius:50%;background:var(--ac);opacity:.6}
+.rk{font-size:14px;color:var(--mu);border-top:1px solid var(--ln);padding-top:12px;margin:0 0 16px}
+.cav{background:#fff;border:1px solid var(--ln);border-radius:8px;padding:12px 16px;margin:0 0 22px;font-size:13px;color:var(--mu)}
+.cav b{display:block;color:var(--ink);font-size:13px;margin-bottom:6px}
+.cav ul{margin:0;padding-left:16px}.cav li{margin-bottom:3px}
 .adw{margin:22px 0;min-height:100px}.adph{border:1px dashed var(--ln);color:var(--mu);text-align:center;padding:40px 0;font-size:13px}
 .btn{display:block;width:100%;text-align:center;background:var(--ac);color:#fff;text-decoration:none;font-weight:700;padding:15px;border-radius:8px;font-size:17px}
 .btn[aria-disabled=true]{background:#9FB3AB;pointer-events:none}
@@ -21,11 +29,12 @@ ul{padding-left:20px;margin:0 0 18px}li{margin-bottom:8px}
 .ft{font-size:12px;color:var(--mu);margin-top:34px;line-height:1.6}.ft a{color:var(--mu)}
 a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
 </style></head><body><main class="ct">
-<div class="hd"><div class="nm">{{NM}}</div><div class="mu">{{BR}} 리포트 {{DT}}</div></div>
+<div class="hd"><div class="nm">{{NM}}</div><div class="mu">{{BR}} 리포트 {{DT}}{{CAT}}</div></div>
 <h1 class="hl">{{HL}}</h1>
 <div class="kvs">{{MT}}</div>
-<ul>{{PTS}}</ul>
-<p class="rk">리스크: {{RK}}</p>
+{{SEC}}
+{{RK}}
+{{CAV}}
 <div class="adw">{{AD}}</div>
 <a id="go" class="btn" href="{{PDF}}" rel="nofollow noopener" target="_blank" aria-disabled="true">원문 PDF 준비 중 <span id="cd">5</span>초</a>
 <p class="og">원문 제목: {{TI}}</p>
